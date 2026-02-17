@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jairo Cestas Básicas</title>
+    
+    <!-- Bibliotecas de Ícones -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+    
+    <!-- Link para o CSS Externo -->
+    <link rel="stylesheet" href="src/styles/styles.css">
+</head>
+<body>
+    <header>
+        <nav id="navbar">
+            <img src="src/imagem/logo-removebg-preview.png" id="nav_logo" alt="Logo Jairo Cestas Básicas">
+
+            <ul id="nav_list">
+                <li class="nav-item active"><a href="#home">Início</a></li>
+                <li class="nav-item"><a href="#menu">Cestas</a></li>
+                <li class="nav-item"><a href="#testimonials">Avaliações</a></li>
+            </ul>
+
+            <a href="https://wa.me/5584987357734" class="btn-default">Peça aqui</a>
+
+            <button id="mobile_btn">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+        </nav>
+
+        <div id="mobile_menu">
+            <ul id="mobile_nav_list">
+                <li class="nav-item"><a href="#home">Início</a></li>
+                <li class="nav-item"><a href="#menu">Cestas</a></li>
+                <li class="nav-item"><a href="#testimonials">Avaliações</a></li>
+            </ul>
+            <a href="https://wa.me/5584987357734" class="btn-default" style="width: 80%; margin: 0 auto 20px auto;">Peça aqui</a>
+        </div>
+    </header>
+
+    <main id="content">
+        <!-- Secção Home -->
+        <section id="home">
+            <div class="shape"></div>
+            <div id="cta">
+                <h1 class="title">A cesta que vai até <span>você</span></h1>
+                <p class="description">Produtos selecionados, qualidade e o melhor preço para sua família no Rio Grande do Norte.</p>
+
+                <div id="cta_buttons">
+                    <a href="#menu" class="btn-default">Ver cestas</a>
+                    <a href="tel:+5584987357734" id="phone_button">
+                        <i class="fa-solid fa-phone"></i>
+                        (84) 98735-7734
+                    </a>
+                </div>
+
+                <div class="social-media-buttons" style="margin-top: 10px;">
+                    <a href="https://wa.me/5584987357734" style="color: #25D366; font-size: 2rem;"><i class="fa-brands fa-whatsapp"></i></a>
+                    <a href="https://www.instagram.com/jairocestasbasicas/" style="color: #E1306C; font-size: 2rem;"><i class="fa-brands fa-instagram"></i></a>
+                </div>
+            </div>
+
+            <div id="banner">
+                <img src="src/imagem/cesta.png" alt="[Cesta Básica]">
+            </div>
+        </section>
+
+        <!-- Secção Menu -->
+        <section id="menu">
+            <h2 class="section-subtitle">Nossas cestas especiais</h2>
+
+            <div id="dishes">
+                <div class="dish">
+                    <img src="https://images.unsplash.com/photo-1506484334402-40f215d8fd40?auto=format&fit=crop&w=400&q=80" class="dish-image" alt="[Cesta Econômica]">
+                    <h3 class="dish-title">Cesta Econômica</h3>
+                    <span class="dish-description">Os itens fundamentais com o máximo de economia.</span>
+                    <div class="dish-price">
+                        <h4>R$ 89,90</h4>
+                        <a href="https://wa.me/5584987357734" class="btn-default"><i class="fa-solid fa-basket-shopping"></i></a>
+                    </div>
+                </div>
+
+                <div class="dish">
+                    <img src="https://images.unsplash.com/photo-1610348725531-843dff563e2c?auto=format&fit=crop&w=400&q=80" class="dish-image" alt="[Cesta Família]">
+                    <h3 class="dish-title">Cesta Família</h3>
+                    <span class="dish-description">Variedade completa com marcas de confiança.</span>
+                    <div class="dish-price">
+                        <h4>R$ 145,00</h4>
+                        <a href="https://wa.me/5584987357734" class="btn-default"><i class="fa-solid fa-basket-shopping"></i></a>
+                    </div>
+                </div>
+
+                <div class="dish">
+                    <img src="https://images.unsplash.com/photo-1583258292688-d0213dc5a3a8?auto=format&fit=crop&w=400&q=80" class="dish-image" alt="[Cesta Premium]">
+                    <h3 class="dish-title">Cesta Premium</h3>
+                    <span class="dish-description">Produtos de marcas renomadas para quem busca o máximo.</span>
+                    <div class="dish-price">
+                        <h4>R$ 210,00</h4>
+                        <a href="https://wa.me/5584987357734" class="btn-default"><i class="fa-solid fa-basket-shopping"></i></a>
+                    </div>
+                </div>
+
+                <div class="dish">
+                    <img src="https://images.unsplash.com/photo-1584622650111-993a426fbf0a?auto=format&fit=crop&w=400&q=80" class="dish-image" alt="[Cesta Limpeza]">
+                    <h3 class="dish-title">Cesta Limpeza</h3>
+                    <span class="dish-description">Kit completo de higiene para manter sua casa impecável.</span>
+                    <div class="dish-price">
+                        <h4>R$ 75,00</h4>
+                        <a href="https://wa.me/5584987357734" class="btn-default"><i class="fa-solid fa-basket-shopping"></i></a>
+                    </div>
+                </div>
+
+                <div class="dish">
+                    <img src="https://images.unsplash.com/photo-1495147466023-ac5c588e2e94?auto=format&fit=crop&w=400&q=80" class="dish-image" alt="[Cesta Café]">
+                    <h3 class="dish-title">Cesta Café</h3>
+                    <span class="dish-description">Seleção especial para começar o dia com energia.</span>
+                    <div class="dish-price">
+                        <h4>R$ 120,00</h4>
+                        <a href="https://wa.me/5584987357734" class="btn-default"><i class="fa-solid fa-basket-shopping"></i></a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Secção Depoimentos -->
+        <section id="testimonials">
+            <img src="https://images.unsplash.com/photo-1556910103-1c02745aae4d?auto=format&fit=crop&w=500&q=80" id="testimonial_chef" alt="[Cozinha]">
+
+            <div id="testimonials_content">
+                <h3 class="section-subtitle">O que dizem os nossos clientes</h3>
+
+                <div id="feedbacks">
+                    <div class="feedback">
+                        <img src="https://i.pravatar.cc/150?u=4" class="feedback-avatar" alt="[Avatar]">
+                        <div class="feedback-content">
+                            <p><strong>Maria Santos</strong> <span><i class="fa-solid fa-star" style="color: #ffc107;"></i> 5.0</span></p>
+                            <p>"Entrega rápida e produtos muito bem embalados!"</p>
+                        </div>
+                    </div>
+
+                    <div class="feedback">
+                        <img src="https://i.pravatar.cc/150?u=12" class="feedback-avatar" alt="[Avatar]">
+                        <div class="feedback-content">
+                            <p><strong>João Pereira</strong> <span><i class="fa-solid fa-star" style="color: #ffc107;"></i> 5.0</span></p>
+                            <p>"O melhor custo-benefício que já encontrei. Qualidade ótima."</p>
+                        </div>
+                    </div>
+
+                    <div class="feedback">
+                        <img src="https://i.pravatar.cc/150?u=25" class="feedback-avatar" alt="[Avatar]">
+                        <div class="feedback-content">
+                            <p><strong>Ana Lúcia</strong> <span><i class="fa-solid fa-star" style="color: #ffc107;"></i> 5.0</span></p>
+                            <p>"Comprei pelo WhatsApp e chegou em menos de 2 horas. Nota 10!"</p>
+                        </div>
+                    </div>
+
+                    <div class="feedback">
+                        <img src="https://i.pravatar.cc/150?u=32" class="feedback-avatar" alt="[Avatar]">
+                        <div class="feedback-content">
+                            <p><strong>Ricardo Lima</strong> <span><i class="fa-solid fa-star" style="color: #ffc107;"></i> 5.0</span></p>
+                            <p>"A Cesta Família salvou o mês. Tudo fresquinho e de marcas boas."</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div id="footer_items">
+            <span id="copyright">&copy; 2024 Jairo Cestas Básicas</span>
+            <div class="social-media-buttons">
+                <a href="https://wa.me/5584987357734"><i class="fa-brands fa-whatsapp"></i></a>
+                <a href="https://www.instagram.com/jairocestasbasicas/"><i class="fa-brands fa-instagram"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Dependências Externas (JS) -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    <script src="https://unpkg.com/scrollreveal"></script>
+    
+    <!-- Link para o JavaScript Externo -->
+    <script src="src/javascript/script.js"></script>
+</body>
+</html>
